@@ -1,0 +1,110 @@
+{
+    "Configuration": [
+        {
+            "ConfigFile": "ForagersGambleConfig.json",
+            "ConfigLabel": "General",
+            "ConfigSource": "ModConfig",
+            "ConfigSide": "Server",
+
+            "Settings": [
+                {
+                    "Type": "Boolean",
+                    "Label": "foragersgamble:Config.Setting.ForgetOnDeath",
+                    "Map": "Main.ForgetOnDeath",
+                    "Description": "Dying will make you forget what foods are named and whether they are dangerous",
+                },
+                {
+                    "Type": "Slider",
+                    "Label": "foragersgamble:Config.Setting.LearnAmountPerEat",
+                    "Map": "Main.LearnAmountPerEat",
+                    "Description": "How much knowledge you gain each time you eat",
+                    "Min": 0.01,
+                    "Max": 1.0,
+                    "Step": 0.01,
+                },
+                {
+                    "Type": "Slider",
+                    "Label": "foragersgamble:Config.Setting.NibbleFactor",
+                    "Map": "Main.NibbleFactor",
+                    "Description": "Multiplier when you nibble. Lower values reduce poison damage and satiety gain",
+                    "Min": 0.01,
+                    "Max": 1.0,
+                    "Step": 0.01,
+                },
+                {
+                  "Type": "Boolean",
+                  "Label": "foragersgamble:Config.Setting.JournalConsumeOnLearn",
+                  "Map": "Main.JournalConsumeOnLearn",
+                  "Description": "Journal is consumed on learning from them. If false, journals are persistent and are never consumed on use",
+                }
+            ],
+        },
+        {
+            "ConfigFile": "ForagersGambleConfig.json",
+            "ConfigLabel": "Shuffle",
+            "ConfigSource": "ModConfig",
+            "ConfigSide": "Server",
+            "Settings": [
+              {
+                "Type": "Boolean",
+                "Label":"foragersgamble:Config.Setting.ShuffleDamagingItems",
+                "Map" : "Main.ShuffleDamagingItems",
+                "Description": "Randomly shuffles damage values",
+              },
+              {
+                "Type": "Boolean",
+                "Label":"foragersgamble:Config.Setting.ShuffleHealingItems",
+                "Map" : "Main.ShuffleHealingItems",
+                "Description": "Randomly shuffles healing values",
+              },
+              {
+                "Type": "Boolean",
+                "Label":"foragersgamble:Config.Setting.ShufflePsychedelicItems",
+                "Map" : "Main.ShufflePsychedelicItems",
+                "Description": "Randomly shuffles psychadelic values",
+              },
+            ],
+        },
+        {            
+          "ConfigFile": "ForagersGambleConfig.json",
+          "ConfigLabel": "Unknowns",
+          "ConfigSource": "ModConfig",
+          "ConfigSide": "Server",
+          "Settings": [
+            {
+             "Type": "Boolean",
+             "Label":"foragersgamble:Config.Setting.UnknownAll",
+             "Map" : "Main.UnknownAll",
+             "Description": " If true, ALL food items will be named 'Unknown {foodtype}' i.e. 'Unknown Fruit' until at least one of that food is eaten. This includes meat and dairy.",
+            },
+            {
+             "Type": "Boolean",
+             "Label":"foragersgamble:Config.Setting.UnknownMushrooms",
+             "Map" : "Main.UnknownMushrooms",
+             "Description": " If true, mushrooms will be named 'Unknown Mushroom' until eaten and identified.",
+            },
+            {
+             "Type": "Boolean",
+             "Label":"foragersgamble:Config.Setting.UnknownPlants",
+             "Map" : "Main.UnknownPlants",
+             "Description": " If true, plants and their respective edible drops will be unknown until eaten and identified.",
+            },
+          ],
+        },
+        {
+          "ConfigFile": "ForagersGambleConfig.json",
+          "ConfigLabel": "Poisons",
+          "ConfigSource": "ModConfig",
+          "ConfigSide": "Server",
+          "Settings": [
+            {
+             "Type": "Boolean",
+             "Label":"foragersgamble:Config.Setting.PoisonOnset",
+             "Map" : "Main.PoisonOnset",
+             "Description": "Whether or not to use the poison onset system",
+            },
+          ],
+        },
+
+    ],
+}
